@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="طيران زاكروس - رحلات طيران إلى جميع دول العالم">
+    <meta name="keywords" content="طيران, حجز رحلات, زاكروس, أربيل">
+    <title>طيران زاكروس - حجز رحلات طيران</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">طيران زاكروس</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#destinations" class="nav-link">الوجهات</a></li>
+                <li><a href="#services" class="nav-link">الخدمات</a></li>
+                <li><a href="#about" class="nav-link">عن الشركة</a></li>
+                <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                <li><a href="#booking" class="nav-link booking-btn">احجز الآن</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">استكشف العالم معنا</h1>
+            <p class="hero-subtitle">رحلات آمنة وموثوقة إلى أكثر من 150 وجهة حول العالم</p>
+            <button class="cta-button">ابدأ الحجز الآن</button>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Flight Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <h2>ابحث عن رحلتك المثالية</h2>
+            <form class="search-form" id="searchForm">
+                <div class="form-group">
+                    <label for="from">من</label>
+                    <input type="text" id="from" placeholder="مدينة المغادرة" required>
+                </div>
+                <div class="form-group">
+                    <label for="to">إلى</label>
+                    <input type="text" id="to" placeholder="مدينة الوصول" required>
+                </div>
+                <div class="form-group">
+                    <label for="departure">تاريخ المغادرة</label>
+                    <input type="date" id="departure" required>
+                </div>
+                <div class="form-group">
+                    <label for="return">تاريخ العودة</label>
+                    <input type="date" id="return">
+                </div>
+                <div class="form-group">
+                    <label for="passengers">عدد المسافرين</label>
+                    <select id="passengers" required>
+                        <option value="1">1 مسافر</option>
+                        <option value="2">2 مسافرين</option>
+                        <option value="3">3 مسافرين</option>
+                        <option value="4">4 مسافرين</option>
+                        <option value="5">5 مسافرين</option>
+                        <option value="6">6 مسافرين</option>
+                    </select>
+                </div>
+                <button type="submit" class="search-btn">بحث عن الرحلات</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <h2 class="section-title">الوجهات الشهيرة</h2>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <span class="flag">🇹🇷</span>
+                    </div>
+                    <h3>اسطنبول</h3>
+                    <p>المدينة التي تجمع بين الحضارة والجمال</p>
+                    <span class="price">من 150 دولار</span>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <span class="flag">🇦🇪</span>
+                    </div>
+                    <h3>دبي</h3>
+                    <p>مدينة الفخامة والحداثة</p>
+                    <span class="price">من 120 دولار</span>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <span class="flag">🇪🇬</span>
+                    </div>
+                    <h3>القاهرة</h3>
+                    <p>عاصمة الحضارة والتاريخ</p>
+                    <span class="price">من 100 دولار</span>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <span class="flag">🇸🇦</span>
+                    </div>
+                    <h3>الرياض</h3>
+                    <p>قلب المملكة النابض</p>
+                    <span class="price">من 110 دولار</span>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <span class="flag">🇬🇧</span>
+                    </div>
+                    <h3>لندن</h3>
+                    <p>عاصمة الأناقة والثقافة</p>
+                    <span class="price">من 250 دولار</span>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <span class="flag">🇫🇷</span>
+                    </div>
+                    <h3>باريس</h3>
+                    <p>مدينة الحب والفن</p>
+                    <span class="price">من 280 دولار</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">خدماتنا المتميزة</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎫</div>
+                    <h3>حجز سهل وسريع</h3>
+                    <p>نظام حجز متقدم وآمن يوفر لك أفضل الأسعار والعروض</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>أمان وموثوقية</h3>
+                    <p>طائرات حديثة وطاقم متدرب بأعلى معايير السلامة</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎁</div>
+                    <h3>عروض خاصة</h3>
+                    <p>احصل على خصومات وعروض حصرية للعملاء المخلصين</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👨‍💼</div>
+                    <h3>خدمة العملاء</h3>
+                    <p>فريق دعم متاح 24/7 لمساعدتك في أي وقت</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧳</div>
+                    <h3>خدمات إضافية</h3>
+                    <p>حجز الفنادق والتأمين والنقل من المطار</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💳</div>
+                    <h3>طرق دفع متعددة</h3>
+                    <p>ادفع بسهولة عبر بطاقات الائتمان والتحويل البنكي</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>عن طيران زاكروس</h2>
+                    <p>شركة طيران زاكروس تأسست برؤية واضحة لتقديم خدمات نقل جوي عالية الجودة وآمنة. نحن نخدم ملايين المسافرين سنوياً ونوفر رحلات إلى أكثر من 150 وجهة حول العالم.</p>
+                    <p>بفضل أسطول حديث من الطائرات وطاقم متخصص ومتدرب، نضمن لك رحلة مريحة وآمنة في كل مرة.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">سنة خبرة</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">وجهة عالمية</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5M+</span>
+                            <span class="stat-label">مسافر سنوياً</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <span>✈️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>العنوان</h3>
+                        <p>أربيل، شارع كركوك</p>
+                        <p>مقابل كاتب عدل</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <h3>ساعات العمل</h3>
+                        <p>من 12:00 صباحاً</p>
+                        <p>إلى 10:00 مساءً</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>الهاتف</h3>
+                        <p>+964 66 2222 222</p>
+                        <p>+964 750 123 4567</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@zagrosairlines.com</p>
+                        <p>booking@zagrosairlines.com</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="اسمك الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="بريدك الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="رقم هاتفك" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="رسالتك" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <h2 class="section-title">احجز رحلتك الآن</h2>
+            <div class="booking-content">
+                <div class="booking-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>اختر وجهتك</h3>
+                        <p>اختر من بين أكثر من 150 وجهة عالمية</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>حدد التواريخ</h3>
+                        <p>اختر تاريخ المغادرة والعودة المناسب لك</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>اختر الرحلة</h3>
+                        <p>اختر من بين عدة خيارات للرحلات المتاحة</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>أكمل الحجز</h3>
+                        <p>أدخل بيانات المسافرين وأكمل الدفع</p>
+                    </div>
+                </div>
+                <button class="cta-button large">ابدأ الحجز</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="offers">
+        <div class="container">
+            <h2 class="section-title">عروضنا الخاصة</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">خصم 30%</div>
+                    <h3>رحلات الصيف</h3>
+                    <p>استمتع بخصم 30% على جميع رحلات الصيف</p>
+                    <span class="offer-period">حتى نهاية أغسطس</span>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">خصم 25%</div>
+                    <h3>حجز مجموعات</h3>
+                    <p>احصل على خصم 25% عند حجز 5 تذاكر فأكثر</p>
+                    <span class="offer-period">طوال السنة</span>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">خصم 20%</div>
+                    <h3>الحجز المبكر</h3>
+                    <p>احجز قبل شهر واحصل على خصم 20%</p>
+                    <span class="offer-period">طوال السنة</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>طيران زاكروس</h4>
+                    <p>شركة طيران رائدة في الشرق الأوسط توفر رحلات آمنة وموثوقة</p>
+                </div>
+                <div class="footer-section">
+                    <h4>الروابط السريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#destinations">الوجهات</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>الشروط والسياسات</h4>
+                    <ul>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                        <li><a href="#">سياسة الاسترجاع</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 طيران زاكروس. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">⬆️</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
